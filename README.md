@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**Riswana896/Riswana896** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Student interested in Web Development.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- 🌱 Currently learning Python.
+- 💻 Learning Frontend and Backend Development.
+- 🌐 Interested in building websites and projects.
+- 🎯 Working towards improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills I'm Learning
+- Python
+- HTML
+- CSS
+- JavaScript
+- Backend Development
+- Database
+
+## 📌 My Goal
+To become a skilled Web Developer and build useful real-world projects.
+
+Thanks for visiting my profile! 😊
